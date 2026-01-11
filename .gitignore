@@ -1,0 +1,30 @@
+# Build directories
+build/
+**/build/
+
+# IDE settings
+.settings/
+**/.settings/
+.vscode/keybindings.json
+**/.vscode/keybindings.json
+
+# Documentation PDFs
+Doc/*.pdf
+
+# Compiled files
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
